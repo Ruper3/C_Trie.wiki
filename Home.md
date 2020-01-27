@@ -1,5 +1,5 @@
-#Welcome to the C_Trie wiki!
-#structs
+
+# structs
 ## node
 ### attributes
 * letter - save a 1 byte char.
@@ -25,5 +25,5 @@
 * get_string - a helper method for print_trie and should not be touched.
 * get_string_reversed - a helper method for print_trie and should not be touched.
 
-#enums
+# enums
 ## boolean - TRUE = 1 , FALSE = 0.
